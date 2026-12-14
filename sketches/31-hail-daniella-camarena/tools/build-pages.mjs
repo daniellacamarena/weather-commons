@@ -8,7 +8,7 @@ for (const d of ['horton-cycle', 'hail-cannon', 'tiemperos'])
 const read = f => fs.readFileSync(f, 'utf8');
 
 // one menu on every page
-const PAGES = [['index.html', 'Globe'], ['comparison.html', 'Comparison'], ['hail-cannon-2018.html', 'Hail cannon'], ['tiemperos-2025.html', 'Tiemperos'], ['archive.html', 'Archive']];
+const PAGES = [['index.html', 'Globe'], ['comparison.html', 'Comparison'], ['hail-cannon-2018.html', 'Hail cannon'], ['tiemperos-2025.html', 'Tiemperos'], ['archive.html', 'Archive'], ['laws.html', 'Laws']];
 const NAV_CSS = '.sitenav{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap;border-bottom:2px solid #000;padding-bottom:10px}'
   + '.sitenav .home{font-weight:700;letter-spacing:.04em;text-decoration:none;color:#000}'
   + '.sitenav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0;font-family:"IBM Plex Mono",Consolas,monospace;font-size:.82rem}'

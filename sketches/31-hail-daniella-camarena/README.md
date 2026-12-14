@@ -30,6 +30,7 @@ node tools/build-pages.mjs
 - `comparison.html`: Horton’s cycle beside each case, with 13 numbered steps and a step-through.
 - `hail-cannon-2018.html`, `tiemperos-2025.html`: one line drawing each, with notes and sources.
 - `archive.html`: carousel of ways of watching the sky, the myth of Tlaloc, Chalchiuhtlicue and Tlalocan, a timeline and a gallery.
+- `laws.html`: an interactive map of laws, proposals and actions on modifying the weather in Mexico (hail cannons, cloud seeding, solar geoengineering), with a list version.
 - `nubes-almecatla-2018.html`: rainfall and cloud data around the plant in 2018 (in Spanish).
 
 ## 1. Event
@@ -90,6 +91,12 @@ Every page carries this reading in a box labelled “Reading · interpretive”:
 - “Living with the mountain” (tiemperos page) draws on Glockner (2008) and Galeana (2025). The term *cosmovisión* still needs a scholarly source: Johanna Broda, to add.
 - “Who the cloud was for” (hail cannon page): Expansión, 15 and 20 Aug 2018 (automatic mode, permit, VW keeps manual firing) and 17 Sep 2018 (state compensation from its catastrophic-risk insurance, no link found to the cannons).
 - The relationship lines in the comparison speak about each practice as a whole, not about one tiempero, one farmer or one storm. The tiemperos’ own account, in their own words, is still not here.
+
+**Laws map** (`laws.html`; reported: official documents and press, checked 2026-12-13; layout and links interpretive)
+- Each box gives its own sources. Main ones: Expansión, 15, 20 Aug and 17 Sep 2018 (VW, Puebla agreement, Conagua permits, Interior Ministry report); Gaceta del Senado, 20 Jul 2020 (point of agreement); H. Congreso de Nuevo León, April 2016; Congreso de Colima, Decree 546 (58th Legislature, committee report August 2018); LET, IIEc UNAM (Jalisco berries, Sayula and Zapotlán el Grande bans); Congreso de Jalisco, initiative by Martín Franco Cuevas; Milenio, January 2025 (State of México initiative); BBC Mundo, El Financiero, Xataka, El Universal, Milenio, Vanguardia (cloud seeding, 2020–2023); Semarnat and Conacyt communiqué 344, 13 Jan 2023, and Infobae, 27 Mar 2023 (solar geoengineering, CBD decision X/33).
+- Box kinds (rule, proposal or announcement, action, international agreement) are this sketch’s classification. Lines show links named in the sources, or, when dashed, links this sketch draws.
+- Still to check: Colima’s publication date; dates of the Jalisco municipal bans; the Jalisco and State of México initiatives’ dates and status; the outcome of Nuevo León’s 2016 request; that Conagua’s power to permit hail cannons is in the law, not only in press reports. Not legal advice.
+- The tiemperos box is interpretive: no rule on the map addresses them.
 
 **Archive images** (loaded from Wikimedia Commons and the Internet Archive)
 - Codex Borgia (Tlaloc), Codex Borbonicus p. 5 (Chalchiuhtlicue), Codex Magliabechiano f. 11r, *Gazeta de Literatura de México* vol. 1 (1790), Stiger vortex gun photographs (State Library of Queensland, 1901–1902): public domain.
