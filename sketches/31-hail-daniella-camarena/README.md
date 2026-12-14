@@ -50,7 +50,7 @@ Nothing here is a physical model of a cloud. The cannon’s effect is not modell
 
 ## 3. Situate
 
-The plant sits in the Puebla–Tlaxcala valley, between the volcanoes and the city, among rain-fed maize fields. The tiemperos work on the volcanoes that make the valley’s afternoon storms. The archive places both in a longer history: Tlaloc and the rain ceremonies, colonial and 19th-century observation (Sahagún, Alzate, the 1877 Observatorio Meteorológico Central), and machines sold to command the weather (Stiger vortex guns, 1896–1902; cloud seeding, 1946).
+The plant sits in the Puebla–Tlaxcala valley, between the volcanoes and the city, among rain-fed maize fields. The tiemperos work on the volcanoes that make the valley’s afternoon storms. The archive places both in a longer history: Tlaloc and the rain ceremonies, colonial and 19th-century observation (Sahagún, Alzate, the Observatorio Meteorológico y Astronómico de México, opened in 1877), and machines sold to command the weather (Stiger vortex guns, 1896–1902; cloud seeding, 1946).
 
 ## 4. Narrate
 
@@ -86,6 +86,8 @@ One practice is a product: a company buys a machine to push storms away from its
 **Archive images** (loaded from Wikimedia Commons and the Internet Archive)
 - Codex Borgia (Tlaloc), Codex Borbonicus p. 5 (Chalchiuhtlicue), Codex Magliabechiano f. 11r, *Gazeta de Literatura de México* vol. 1 (1790), Stiger vortex gun photographs (State Library of Queensland, 1901–1902): public domain.
 - Tlalocan mural detail, Tepantitla: photo by Juan Carlos Fonseca Mata, CC BY-SA 4.0.
+- Timeline photos, added 2026-12-13: Tovar Codex, Etzalcualiztli (c. 1585); Florentine Codex, Book VII opening page (1577, World Digital Library scan); Palacio Nacional, Mexico City, during a Cinco de Mayo celebration, photographed by William Henry Jackson (1884–1885), Library of Congress: public domain, observed. GOES-16 and GOES-13 first-day comparison, 15 Jan 2017, NASA/NOAA: public domain, observed. “The Pittsfield Flight”, a modern map by Elijah Joyce (2025), CC BY-SA 4.0: interpretive, not a 1946 document, and its notes are unchecked.
+- The 1877 entry follows the official history of the Servicio Meteorológico Nacional (https://smn.conagua.gob.mx/es/smn/historia, read 2026-12-13): decree 6 Feb 1877, opened 6 Mar 1877 on the Palacio Nacional roof, Bárcena director from 1880 to 1899, telegraph network by 1901. That page also says the observatory moved to Chapultepec in 1878 but was still at the Palacio Nacional in 1883, without explaining; to check. The photo shows the Palacio Nacional about eight years after the observatory opened; no free photo of the observatory itself was found. The 1896 Styria entry shows the Stiger guns as tried in Queensland in 1901. The 1989 tiemperos entry uses this sketch’s drawing, not a photo of a tiempero, because using their image needs their consent.
 - Timeline facts are general history and still need checking against cited sources.
 
 **What this sketch cannot show**

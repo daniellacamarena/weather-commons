@@ -4,8 +4,10 @@ Working notes for sketch 31. Read this first. Date each entry, and move items to
 
 ## Next
 
-- Check the archive timeline against cited sources (Teotihuacan dates, Codex Borgia origin, Alzate’s weather notes, Stiger dates) and add citations.
-- Find free-to-use images for the 1877 Observatorio Meteorológico Central and for a Florentine Codex Book VII page on clouds or hail.
+- Check the archive timeline against cited sources (Teotihuacan dates, Codex Borgia origin, Alzate’s weather notes, Stiger dates; the 1877 entry now follows the SMN history) and add citations.
+- Check the observatory’s moves: the SMN history says it went to Chapultepec in 1878, yet was still at the Palacio Nacional in 1883.
+- Find a free-to-use image of the Observatorio Meteorológico y Astronómico itself on the Palacio Nacional roof (the timeline shows W. H. Jackson’s 1884–1885 photo of the palace for now; Conagua’s history “135 años” has old photos but no stated licence), and a Florentine Codex Book VII page on clouds or hail (the timeline shows the book’s opening page).
+- Optional: use the Book VII and Palacio Nacional images on the carousel’s two “no image yet” cards too.
 - Replace the blog source for the Alcalican cave with ethnography (Broda and Albores 1997; Glockner 1996, 2000).
 - Decide the site language: `nubes-almecatla-2018.html` is in Spanish, the rest in English.
 - Check the Horton step names against Horton’s 1931 figure.
@@ -28,4 +30,5 @@ Working notes for sketch 31. Read this first. Date each entry, and move items to
 - 2026-11-02: started from the template.
 - 2026-11-02: first page: question, Sources and limits, synthetic layer labelled.
 - 2026-11-22: title changed from "Hail Daniella Camarena" to "The water cycle".
+- 2026-12-13: a photo on every timeline entry in the archive, each linked to its source and licence.
 - 2026-11-23: v0.2. Replaced the starter page with the site: globe (live clouds, 2018 season playback, CHIRPS anomaly, ritual days), Horton comparison with 13 steps, hail cannon and tiemperos drawings, archive. The synthetic wind dots are gone.
