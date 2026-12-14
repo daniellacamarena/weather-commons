@@ -36,6 +36,7 @@ Working notes for sketch 31. Read this first. Date each entry, and move items to
 - 2026-11-22: title changed from "Hail Daniella Camarena" to "The water cycle".
 - 2026-12-13: a photo on every timeline entry in the archive, each linked to its source and licence.
 - 2026-12-13: reading layer on every page: front-page statement (Spanish and English), “Living with the mountain” (tiemperos), “Who the cloud was for” (hail cannon), a relationship line on each comparison step and in the table, and an archive note on the three strands.
+- 2026-12-13: archive made compact: introduction beside the reading box, smaller gaps, and smaller images (carousel cards 280 px, myth pictures 200 px tall, timeline photos 150 px, gallery tiles 160 px).
 - 2026-12-13: removed the opening statement about pueblos originarios (Spanish and English) from the front-page reading box, at Daniella’s request. The box now opens with the two ways of living with the same cloud.
 - 2026-12-13: links to other websites open in a new tab on every page (a small script at the end of each page and template); links between the sketch’s own pages stay in the same tab.
 - 2026-12-13: Laws map fits the screen: it comes right after the title and stretches to the window’s height, with the chosen box’s details beside it on wide screens; the introduction and reading box moved below the map.
