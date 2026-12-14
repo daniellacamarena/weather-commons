@@ -11,13 +11,14 @@
   --head:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;--mono:"IBM Plex Mono",Consolas,monospace;}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--head);font-size:16px;line-height:1.5;
-  padding:28px max(16px,env(safe-area-inset-left,0px)) 48px max(16px,env(safe-area-inset-right,0px))}
-main{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+  padding:14px max(16px,env(safe-area-inset-left,0px)) 48px max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1600px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+main>section+section,main>.lede{margin-top:18px}
 a{color:var(--ink)}
-h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:700;letter-spacing:.02em;text-transform:uppercase;margin:0;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:700;letter-spacing:.02em;text-transform:uppercase;margin:0;line-height:1.05;text-wrap:balance}
 h2{font-size:1.25rem;text-transform:uppercase;letter-spacing:.05em;margin:0 0 4px}
 h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.04em;margin:0}
-.sub{font-family:var(--mono);font-size:.85rem;color:var(--soft);margin:8px 0 0;max-width:80ch}
+.sub{font-family:var(--mono);font-size:.78rem;color:var(--soft);margin:4px 0 0}
 .mono{font-family:var(--mono);font-size:.8rem;color:var(--soft)}
 p{margin:0}
 .lede{max-width:70ch;font-size:1.05rem}
@@ -25,6 +26,7 @@ button{font:inherit;color:inherit;background:var(--paper);border:2px solid var(-
 button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .sitenav{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap;border-bottom:2px solid #000;padding-bottom:10px}.sitenav .home{font-weight:700;letter-spacing:.04em;text-decoration:none}.sitenav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0;font-family:var(--mono);font-size:.82rem}.sitenav a{display:inline-block;padding:6px 0}.sitenav a[aria-current=page]{font-weight:600;text-decoration-thickness:3px}
 section{display:flex;flex-direction:column;gap:14px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .secthead{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:12px}
 
 /* reading: the sketch's interpretive argument, in the same box on every page */
@@ -41,29 +43,34 @@ section{display:flex;flex-direction:column;gap:14px}
 .k.reading{border-style:dotted;border-width:3px}
 .k.hub{border-width:3px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .k.center{border-width:4px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--mono);font-size:.75rem;color:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-family:var(--mono);font-size:.72rem;color:var(--soft)}
 .legend span{display:inline-flex;align-items:center;gap:6px}
-.legend i{display:inline-block;width:26px;height:16px}
+.legend i{display:inline-block;width:22px;height:13px}
 .legend i.line{height:0;border-top:2px solid var(--ink)}
 .legend i.line.rel{border-top-style:dashed}
 
-/* map: lines in an SVG underneath, boxes on top, both in the same 1200 x 860 frame */
+/* map: lines in an SVG underneath, boxes on top, placed in a 1200 x 860 frame that stretches
+   to fill the rest of the screen (height set by the script), so the whole map is seen at once */
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media (min-width:1000px){.mapgrid{grid-template-columns:minmax(0,1fr) 300px}}
 .mapwrap{overflow-x:auto;border:2px solid var(--ink)}
-.map{position:relative;min-width:900px;aspect-ratio:1200/860;container-type:inline-size;background:var(--paper)}
+.map{position:relative;min-width:640px;height:var(--maph,640px);container-type:size;background:var(--paper)}
 .map svg{position:absolute;inset:0;width:100%;height:100%}
 .map line{stroke:var(--ink);stroke-width:1.4;opacity:.55}
 .map line.rel{stroke-dasharray:6 5}
 .map line.hubline{stroke-width:2.4;opacity:.8}
 .map line.on{stroke-width:3.4;opacity:1}
 .map.focus line:not(.on){opacity:.12}
-.node{position:absolute;transform:translate(-50%,-50%);width:15%;padding:.45cqw .6cqw;font-size:1.08cqw;line-height:1.2;text-align:center}
-.node small{display:block;font-family:var(--mono);font-size:.82cqw;font-weight:400;text-transform:none;letter-spacing:0;margin-top:2px;opacity:.85}
-.node.hub{width:14%;font-size:1.25cqw}
-.node.center{width:19%;font-size:1.35cqw;padding:.8cqw}
+.node{position:absolute;transform:translate(-50%,-50%);width:15%;padding:.35em .45em;font-size:max(10px,min(1.12cqw,1.75cqh));line-height:1.18;text-align:center}
+.node small{display:block;font-family:var(--mono);font-size:.76em;font-weight:400;text-transform:none;letter-spacing:0;margin-top:2px;opacity:.85}
+.node.hub{width:14%;font-size:max(11px,min(1.28cqw,2cqh))}
+.node.center{width:19%;font-size:max(12px,min(1.4cqw,2.2cqh));padding:.6em}
 .node[aria-pressed="true"]{outline:4px solid var(--ink);outline-offset:3px}
 .map.focus .node:not(.near){opacity:.35}
 
-/* detail of the chosen item */
+/* detail of the chosen item: beside the map on wide screens, under it otherwise */
+@media (min-width:1000px){.mapgrid .detail{grid-template-columns:1fr;align-content:start;max-height:calc(var(--maph,640px) + 4px);overflow-y:auto}
+  .mapgrid .detail>div+div{border-left:0;border-top:2px solid var(--ink)}}
 .detail{border:2px solid var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:0}
 @media (max-width:860px){.detail{grid-template-columns:1fr}}
 .detail>div{padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
@@ -92,17 +99,9 @@ details p{font-size:.94rem;margin:4px 0}
     <h1>Laws and actions: who may modify the weather in Mexico</h1>
     <p class="sub">A map of rules, proposals and actions on hail cannons, cloud seeding and solar geoengineering · press reports and official documents · checked December 2026</p>
   </header>
-  <p class="lede">Mexico has no single national law on modifying the weather. Each technique is handled in its own way: the federal government runs cloud seeding itself, hail cannons are being restricted state by state, and solar geoengineering was turned away by an announcement, not a law. Choose any box to see what it is, where it comes from and what it connects to.</p>
-
-  <section class="reading" aria-label="How to read this map">
-    <span class="lab">Reading · interpretive</span>
-    <p>The state seeds clouds itself, limits cannons mostly after farmers protest, and rejects solar geoengineering when a foreign company tries it without asking. Who may modify the weather depends less on what a technique does to a cloud than on who owns the machine, who benefits and who bears the cost. None of these rules speaks to the tiemperos, who ask the cloud rather than command it.</p>
-  </section>
 
   <section aria-labelledby="map-h">
-    <div class="secthead">
-      <div><h2 id="map-h">The map</h2><p class="mono">Choose a box. Lines show how items connect. On a small screen, scroll the map sideways or use the list below.</p></div>
-    </div>
+    <h2 id="map-h" class="visually-hidden">The map</h2>
     <div class="legend" aria-label="Key">
       <span><i class="k rule"></i>rule in force</span>
       <span><i class="k proposal"></i>proposal or announcement, not law</span>
@@ -111,9 +110,19 @@ details p{font-size:.94rem;margin:4px 0}
       <span><i class="k reading"></i>this sketch’s reading</span>
       <span><i class="line"></i>led to, part of</span>
       <span><i class="line rel"></i>related, claimed or would cover</span>
+      <span>· choose a box to see its sources</span>
     </div>
-    <div class="mapwrap"><div class="map" id="map"><svg id="lines" viewBox="0 0 1200 860" preserveAspectRatio="none" aria-hidden="true"></svg></div></div>
-    <div class="detail" id="detail" aria-live="polite"></div>
+    <div class="mapgrid">
+      <div class="mapwrap"><div class="map" id="map"><svg id="lines" viewBox="0 0 1200 860" preserveAspectRatio="none" aria-hidden="true"></svg></div></div>
+      <div class="detail" id="detail" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <p class="lede">Mexico has no single national law on modifying the weather. Each technique is handled in its own way: the federal government runs cloud seeding itself, hail cannons are being restricted state by state, and solar geoengineering was turned away by an announcement, not a law. Choose any box to see what it is, where it comes from and what it connects to.</p>
+
+  <section class="reading" aria-label="How to read this map">
+    <span class="lab">Reading · interpretive</span>
+    <p>The state seeds clouds itself, limits cannons mostly after farmers protest, and rejects solar geoengineering when a foreign company tries it without asking. Who may modify the weather depends less on what a technique does to a cloud than on who owns the machine, who benefits and who bears the cost. None of these rules speaks to the tiemperos, who ask the cloud rather than command it.</p>
   </section>
 
   <section aria-labelledby="list-h">
@@ -254,6 +263,16 @@ function select(id) {
   detail.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => select(b.dataset.go)));
 }
 select(null);
+
+// fit the map to the screen: from its top edge (page scrolled to the top) to the bottom of the window
+function fit() {
+  const top = map.getBoundingClientRect().top + window.scrollY;
+  const h = Math.max(480, Math.round(window.innerHeight - top - 14));
+  document.documentElement.style.setProperty('--maph', h + 'px');
+}
+fit();
+addEventListener('resize', fit);
+if (document.fonts) document.fonts.ready.then(fit);
 
 // list version, grouped by technique
 const GROUPS = [['Overview', ['mx']], ['Hail cannons', ['hail', 'vw', 'pue', 'conagua', 'segob', 'senado', 'nl16', 'col', 'jalm', 'jali', 'mex']],
