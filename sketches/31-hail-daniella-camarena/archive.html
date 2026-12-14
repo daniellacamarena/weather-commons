@@ -98,6 +98,10 @@ dialog .lb .txt{padding:18px;display:flex;flex-direction:column;gap:10px;border-
 @media (max-width:760px){dialog .lb .txt{border-left:0;border-top:2px solid var(--ink)}}
 dialog .close{position:absolute;top:8px;right:8px;width:44px;height:44px;font-size:1.2rem;font-weight:700}
 .src{font-family:var(--mono);font-size:.78rem;color:var(--soft);border-top:1px solid var(--ink);padding-top:12px}
+/* reading: the sketch's interpretive argument, in the same box on every page */
+.reading{border:2px solid var(--ink);padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.reading .lab{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.reading p{max-width:80ch}
 </style>
 </head>
 <body>
@@ -109,6 +113,10 @@ dialog .close{position:absolute;top:8px;right:8px;width:44px;height:44px;font-si
     <p class="sub">Three strands that keep crossing: rituals that ask for rain, instruments that measure it, and machines that try to command it.</p>
   </header>
   <p class="lede">Long before anyone fired a cannon at a cloud, people in central Mexico read the weather, named its powers and climbed mountains to ask for rain. Then came written observations, instruments and observatories. Then came machines sold to stop hail or make rain. The tiemperos and the hail cannon at VW Puebla are the latest meeting of these strands.</p>
+  <section class="reading" aria-label="How to read the three strands">
+    <span class="lab">Reading · interpretive</span>
+    <p>Read the three strands as three relationships with the weather. Ritual asks, and gives back. Science measures. Capital commands, and counts the cloud as a cost. The tiemperos carry the first into the present; the hail cannon carries the third.</p>
+  </section>
   <div class="mono" style="display:flex;gap:16px;flex-wrap:wrap"><span><span class="strand ritual">ritual</span> asking the weather</span><span><span class="strand science">science</span> measuring the weather</span><span><span class="strand capital">capital</span> commanding the weather</span></div>
 
   <!-- carousel -->

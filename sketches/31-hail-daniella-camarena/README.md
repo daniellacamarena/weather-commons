@@ -56,6 +56,8 @@ The plant sits in the Puebla–Tlaxcala valley, between the volcanoes and the ci
 
 One practice is a product: a company buys a machine to push storms away from its property, and the cost, real or feared, falls on the farmers around it. The other is a relationship: a community invites the clouds in for everyone’s fields. Neither has been shown to change a cloud. The difference lies in who decides, who benefits and who pays. Viewers should not conclude that the cannon caused the 2018 drought: the rain near the plant was below normal, but the data cannot show cause.
 
+Every page carries this reading in a box labelled “Reading · interpretive”: the tiemperos live in *reciprocidad* with the mountain, a cycle of asking, receiving and giving thanks, in which people are part of nature; the hail cannon takes an extractive view, in which the cloud is a risk to stock managed for one owner. The front page states it, the tiemperos and hail cannon pages develop it, the comparison adds a relationship line to each step, and the archive reads its three strands through it.
+
 ## Sources and limits
 
 **Imagery** (observed; NASA GIBS / Worldview, open use, loaded live, not stored)
@@ -82,6 +84,12 @@ One practice is a product: a company buys a machine to push storms away from its
 
 **Interpretive layers on the globe**
 - Arrows for the farmers’ account (clouds splitting before the fields) and for moist air rising up the volcano slopes. Schematic, not observed tracks or winds.
+
+**Reading layer** (interpretive; this sketch’s argument, written by Daniella)
+- The opening statement on the front page is Daniella’s paraphrase of a widely shared idea about Indigenous peoples and nature, not a quotation. Background: INPI, “Los pueblos indígenas y su relación con el medio ambiente”, 5 June 2017 (https://www.gob.mx/inpi/articulos/los-pueblos-indigenas-y-su-relacion-con-el-medio-ambiente), which speaks of a specific way of conceiving the relation between nature and society, and of a spiritual relation to it. It does not discuss reciprocity, mountains or rituals.
+- “Living with the mountain” (tiemperos page) draws on Glockner (2008) and Galeana (2025). The term *cosmovisión* still needs a scholarly source: Johanna Broda, to add.
+- “Who the cloud was for” (hail cannon page): Expansión, 15 and 20 Aug 2018 (automatic mode, permit, VW keeps manual firing) and 17 Sep 2018 (state compensation from its catastrophic-risk insurance, no link found to the cannons).
+- The relationship lines in the comparison speak about each practice as a whole, not about one tiempero, one farmer or one storm. The tiemperos’ own account, in their own words, is still not here.
 
 **Archive images** (loaded from Wikimedia Commons and the Internet Archive)
 - Codex Borgia (Tlaloc), Codex Borbonicus p. 5 (Chalchiuhtlicue), Codex Magliabechiano f. 11r, *Gazeta de Literatura de México* vol. 1 (1790), Stiger vortex gun photographs (State Library of Queensland, 1901–1902): public domain.
