@@ -12,7 +12,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--head);font-size:16px;line-height:1.5;
   padding:28px max(16px,env(safe-area-inset-left,0px)) 48px max(16px,env(safe-area-inset-right,0px))}
-main{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:44px}
+main{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
 a{color:var(--ink)}
 h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:700;letter-spacing:.02em;text-transform:uppercase;margin:0;line-height:1.05;text-wrap:balance}
 h2{font-size:1.25rem;text-transform:uppercase;letter-spacing:.05em;margin:0 0 4px}
@@ -37,14 +37,14 @@ section{display:flex;flex-direction:column;gap:14px}
 .carousel{position:relative}
 .track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 14px;overscroll-behavior-x:contain}
 .track::-webkit-scrollbar{height:8px}.track::-webkit-scrollbar-thumb{background:var(--ink)}
-.card{flex:0 0 min(420px,82vw);scroll-snap-align:start;border:2px solid var(--ink);display:flex;flex-direction:column;background:var(--paper)}
+.card{flex:0 0 min(280px,72vw);scroll-snap-align:start;border:2px solid var(--ink);display:flex;flex-direction:column;background:var(--paper)}
 .card .img{aspect-ratio:4/3;background:var(--tint);border-bottom:2px solid var(--ink);overflow:hidden;display:flex;align-items:center;justify-content:center}
 .card img{width:100%;height:100%;object-fit:contain;display:block;background:var(--tint)}
 .card .noimg{font-family:var(--mono);font-size:.8rem;color:var(--soft);padding:20px;text-align:center}
-.card .noimg b{display:block;font-family:var(--head);font-size:2.6rem;color:var(--ink);line-height:1}
+.card .noimg b{display:block;font-family:var(--head);font-size:1.9rem;color:var(--ink);line-height:1}
 .card .txt{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card .when{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.card .when b{font-size:1.4rem}
+.card .when b{font-size:1.2rem}
 .card .credit{font-family:var(--mono);font-size:.7rem;color:var(--soft);margin-top:auto}
 .ctrl{display:flex;gap:8px;align-items:center}
 .ctrl button{width:44px;height:44px;font-size:1.2rem;font-weight:700}
@@ -56,15 +56,15 @@ section{display:flex;flex-direction:column;gap:14px}
 .myth>div+div{border-left:2px solid var(--ink)}
 @media (max-width:860px){.myth>div+div{border-left:0;border-top:2px solid var(--ink)}}
 .myth .nah{font-family:var(--mono);font-size:.78rem;color:var(--soft)}
-.myth figure{margin:0;border:1px solid var(--ink);background:var(--tint);aspect-ratio:4/3;position:relative;overflow:hidden}
+.myth figure{margin:0;border:1px solid var(--ink);background:var(--tint);height:200px;position:relative;overflow:hidden}
 .myth figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .link{border-top:1px solid var(--ink);padding-top:8px;font-size:.92rem}
 
 /* timeline */
 .timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--ink);margin-left:8px}
-.timeline li{position:relative;padding:0 0 22px 24px;display:grid;grid-template-columns:150px 1fr 220px;gap:6px 16px;align-items:start}
+.timeline li{position:relative;padding:0 0 22px 24px;display:grid;grid-template-columns:150px 1fr 150px;gap:6px 16px;align-items:start}
 @media (max-width:860px){.timeline li{grid-template-columns:150px 1fr}.timeline figure{grid-column:2}}
-@media (max-width:640px){.timeline li{grid-template-columns:1fr}.timeline figure{grid-column:auto;max-width:320px}}
+@media (max-width:640px){.timeline li{grid-template-columns:1fr}.timeline figure{grid-column:auto;max-width:200px}}
 .timeline figure{margin:0;display:flex;flex-direction:column;gap:4px}
 .timeline figure a{display:block;border:1px solid var(--ink);background:var(--tint);aspect-ratio:4/3;overflow:hidden}
 .timeline figure img{width:100%;height:100%;object-fit:contain;display:block}
@@ -81,7 +81,7 @@ section{display:flex;flex-direction:column;gap:14px}
 .filters button{border:0;padding:8px 14px;min-height:44px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.82rem}
 .filters button+button{border-left:2px solid var(--ink)}
 .filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 .tile{border:2px solid var(--ink);padding:0;text-align:left;display:flex;flex-direction:column;background:var(--paper)}
 .tile .img{aspect-ratio:1;background:var(--tint);border-bottom:2px solid var(--ink);display:flex;overflow:hidden}
 .tile img{width:100%;height:100%;object-fit:cover;display:block}
@@ -100,6 +100,10 @@ dialog .close{position:absolute;top:8px;right:8px;width:44px;height:44px;font-si
 .src{font-family:var(--mono);font-size:.78rem;color:var(--soft);border-top:1px solid var(--ink);padding-top:12px}
 /* reading: the sketch's interpretive argument, in the same box on every page */
 .reading{border:2px solid var(--ink);padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+/* introduction: text and strand key beside the reading box, so the images start higher */
+.intro{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}
+.intro .left{display:flex;flex-direction:column;gap:14px}
+@media (min-width:900px){.intro{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px}}
 .reading .lab{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
 .reading p{max-width:80ch}
 </style>
@@ -112,12 +116,16 @@ dialog .close{position:absolute;top:8px;right:8px;width:44px;height:44px;font-si
     <h1>Archive: where did this history begin?</h1>
     <p class="sub">Three strands that keep crossing: rituals that ask for rain, instruments that measure it, and machines that try to command it.</p>
   </header>
+  <div class="intro">
+    <div class="left">
   <p class="lede">Long before anyone fired a cannon at a cloud, people in central Mexico read the weather, named its powers and climbed mountains to ask for rain. Then came written observations, instruments and observatories. Then came machines sold to stop hail or make rain. The tiemperos and the hail cannon at VW Puebla are the latest meeting of these strands.</p>
+  <div class="mono" style="display:flex;gap:16px;flex-wrap:wrap"><span><span class="strand ritual">ritual</span> asking the weather</span><span><span class="strand science">science</span> measuring the weather</span><span><span class="strand capital">capital</span> commanding the weather</span></div>
+    </div>
   <section class="reading" aria-label="How to read the three strands">
     <span class="lab">Reading · interpretive</span>
     <p>Read the three strands as three relationships with the weather. Ritual asks, and gives back. Science measures. Capital commands, and counts the cloud as a cost. The tiemperos carry the first into the present; the hail cannon carries the third.</p>
   </section>
-  <div class="mono" style="display:flex;gap:16px;flex-wrap:wrap"><span><span class="strand ritual">ritual</span> asking the weather</span><span><span class="strand science">science</span> measuring the weather</span><span><span class="strand capital">capital</span> commanding the weather</span></div>
+  </div>
 
   <!-- carousel -->
   <section aria-labelledby="obs-h">
