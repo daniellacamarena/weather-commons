@@ -68,6 +68,8 @@ figcaption b{font-family:var(--head);color:var(--ink);text-transform:uppercase;l
 .tag.claim i{border-style:dashed}
 .tag.none i{border-color:#aaa}
 .readout .muted{color:var(--soft)}
+.readout .rel{border-top:1px solid var(--ink);margin-top:10px;padding-top:8px}
+.readout .rel span{display:block;font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
 .legend{font-family:var(--mono);font-size:.8rem;color:var(--soft);display:flex;gap:18px;flex-wrap:wrap}
 
 /* comparison table */
@@ -78,6 +80,7 @@ tr:last-child th,tr:last-child td{border-bottom:0}
 thead th{border-bottom:2px solid var(--ink);text-transform:uppercase;letter-spacing:.04em;font-size:.9rem}
 tbody th{font-weight:700;text-transform:uppercase;letter-spacing:.03em;font-size:.85rem;width:20%}
 td{font-size:.95rem;width:40%}
+th small{font-family:var(--mono);font-weight:400;font-size:.7rem;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
 td+td,th+td{border-left:1px solid var(--ink)}
 .src{font-family:var(--mono);font-size:.78rem;color:var(--soft);border-top:1px solid var(--ink);padding-top:12px;margin:0}
 .src a{color:var(--ink)}
@@ -920,6 +923,7 @@ td+td,th+td{border-left:1px solid var(--ink)}
           <tr><th scope="row">Time</th><td>One season: May to 20 August 2018.</td><td>A ritual year from March to November, repeated every year.</td></tr>
           <tr><th scope="row">Knowledge</th><td>Engineering and radar automation, sold as a product.</td><td>Ritual, dreams and reading the clouds, passed on in the community.</td></tr>
           <tr><th scope="row">Horton steps</th><td>Claims to act at 3–4. The losses show up at 4, 8 and 10. Its paved lot adds 9.</td><td>Claims to act at 3–4. The ritual follows the cycle from 2 to 12, from the cloud to the springs.</td></tr>
+          <tr><th scope="row">Relationship<br><small>interpretive</small></th><td>Extraction: the cloud is a risk to stock, pushed away for one owner. Others bear the cost.</td><td>Reciprocity: the cloud is asked for, received and thanked. The rain is for everyone’s fields.</td></tr>
           <tr><th scope="row">Evidence</th><td>Studies have found no measurable effect of hail cannons on hail or rain. July 2018 rain at the plant was 20–35% of normal.</td><td>Not shown to change a cloud. The practice itself is documented by ethnography (Glockner).</td></tr>
         </tbody>
       </table>
@@ -969,6 +973,18 @@ const STEPS = [
   {n:13, name:'Stream flow', d:'Channels carry the water back to the sea.',
    hail:['none','Not shown.'], tiemp:['none','Not shown.']},
 ];
+// relationship each case assumes at a step (interpretive): [hail cannon, tiemperos]; null = nothing to say
+const REL = {
+  2: [null, 'The mountain is where clouds are made, Tlaloc’s home, not a backdrop.'],
+  3: ['A forming cloud is a threat, fired at before it can grow.', 'The cloud is called and welcomed, like a visitor.'],
+  4: ['Hail is a risk to stock; the aim is that nothing falls on the lot.', 'Rain is a gift asked for everyone’s fields; only the hail is asked to go elsewhere.'],
+  5: ['What is protected is the cars, not the crops.', null],
+  6: [null, 'The milpa gives water back to the air: the cycle returns what it received.'],
+  8: [null, 'The rain stays in the land that feeds the village.'],
+  9: ['Ground paved for production sends the rain away.', null],
+  10: ['The loss falls on others: the farmers’ maize.', 'The water carries the milpa the offering asked for.'],
+  12: [null, 'Springs are marked with crosses and thanked: the water belongs to someone, and is asked for.'],
+};
 const TAG = {water:'what happens to the water', claim:'what they say they change', none:'not touched here'};
 let current = 'hail', step = null, timer = null;
 const plates = document.getElementById('plates');
@@ -987,8 +1003,9 @@ play.type = 'button'; play.className = 'play'; play.textContent = '▶ Play the 
 play.addEventListener('click', () => timer ? stop() : start());
 stepsEl.appendChild(play);
 
-function cell(who, [kind, text]) {
-  return `<div><div class="who">${who}</div><span class="tag ${kind}"><i></i>${TAG[kind]}</span><p class="${kind === 'none' ? 'muted' : ''}">${text}</p></div>`;
+function cell(who, [kind, text], rel) {
+  return `<div><div class="who">${who}</div><span class="tag ${kind}"><i></i>${TAG[kind]}</span><p class="${kind === 'none' ? 'muted' : ''}">${text}</p>`
+    + (rel ? `<p class="rel"><span>Relationship · interpretive</span>${rel}</p>` : '') + `</div>`;
 }
 function render() {
   document.querySelectorAll('.switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.case === current)));
@@ -998,13 +1015,13 @@ function render() {
   plates.querySelectorAll('.hs').forEach(g => g.classList.toggle('on', +g.dataset.step === step));
   if (step === null) {
     readout.innerHTML = `<div><div class="num">—</div><div class="name">Choose a step</div><p>Pick a number, press play, or click a numbered circle in either drawing.</p></div>` +
-      cell('Hail cannon', ['claim', 'Acts at steps 3–4. The losses show up at 4, 8 and 10.']) +
-      cell('Tiemperos', ['claim', 'Act at steps 3–4. The ritual follows the cycle from 2 to 12.']);
+      cell('Hail cannon', ['claim', 'Acts at steps 3–4. The losses show up at 4, 8 and 10.'], 'Extraction: the cloud is a risk to stock, pushed away for one owner.') +
+      cell('Tiemperos', ['claim', 'Act at steps 3–4. The ritual follows the cycle from 2 to 12.'], 'Reciprocity: the cloud is asked for, received and thanked, for everyone’s fields.');
     return;
   }
-  const s = STEPS[step - 1];
+  const s = STEPS[step - 1], rel = REL[s.n] || [];
   readout.innerHTML = `<div><div class="num">${s.n}</div><div class="name">${s.name}</div><p>${s.d}</p></div>` +
-    cell('Hail cannon', s.hail) + cell('Tiemperos', s.tiemp);
+    cell('Hail cannon', s.hail, rel[0]) + cell('Tiemperos', s.tiemp, rel[1]);
 }
 function select(n) { step = n; render(); }
 function start() {

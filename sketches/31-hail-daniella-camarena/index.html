@@ -67,6 +67,10 @@ nav.pages a{color:var(--ink);text-decoration:none;padding:9px 0;border-bottom:1p
 nav.pages a span{font-family:var(--mono);font-weight:400;text-transform:none;letter-spacing:0;font-size:.72rem;color:var(--soft);text-align:right}
 nav.pages a.soon{color:#888;pointer-events:none}
 .credit{font-family:var(--mono);font-size:.66rem;color:var(--soft)}
+/* reading: the sketch's interpretive argument, in the same box on every page */
+.reading{border:2px solid var(--ink);padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.reading .lab{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.reading .es{font-weight:600}
 
 /* map labels (HTML markers) */
 .pin{font-family:var(--head);font-size:12px;font-weight:700;color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:2px 6px;white-space:nowrap;text-transform:uppercase;letter-spacing:.03em;pointer-events:none;transform:translateY(-14px)}
@@ -105,6 +109,14 @@ nav.pages a.soon{color:#888;pointer-events:none}
 <div class="stamp" id="stamp" aria-live="polite"></div>
 
 <template id="t-now">
+  <section class="reading" aria-label="How to read this site">
+    <span class="lab">Reading · interpretive</span>
+    <p class="es" lang="es">Para muchos pueblos originarios de México, las personas son parte de la naturaleza, no algo aparte. El monte, el agua, la nube y el maíz son parientes con quienes se convive y a quienes se corresponde, no recursos que se toman.</p>
+    <p>For many Indigenous peoples in Mexico, people are part of nature, not set apart from it. The mountain, the water, the cloud and the maize are relations to live with and give back to, not resources to take.</p>
+    <p>This site follows two ways of living with the same cloud. For the tiemperos of Popocatépetl and Iztaccíhuatl, mountain, cloud, maize and people belong to one living fabric: they feed the volcanoes, and the volcanoes give rain. This is <i lang="es">reciprocidad</i>, a cycle of giving and receiving.</p>
+    <p>For the car plant at Almecatla, the cloud was a risk to the cars in its lot, to be pushed away by a machine. The cost, real or feared, fell on the fields around it. This is an extractive view: the cloud as an obstacle to production.</p>
+    <p>Neither has been shown to change a cloud. What differs is the relationship: who decides, who benefits and who pays.</p>
+  </section>
   <p>These are the clouds over the Earth right now. Over the Americas they come from the GOES-East satellite, updated every 10 minutes, at night too. The rest of the world shows the latest complete day of daytime passes.</p>
   <div class="layers">
     <label class="layer"><input type="checkbox" data-layer="goes" checked><i class="sw img"></i><span>Live clouds, Americas<small>observed · GOES-East GeoColor</small></span></label>

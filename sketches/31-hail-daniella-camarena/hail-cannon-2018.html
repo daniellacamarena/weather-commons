@@ -18,6 +18,11 @@ h1{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;letter-spacing:.02em;tex
 .key p{margin:0;font-size:.95rem}
 .src{font-family:var(--mono);font-size:.78rem;color:var(--soft);border-top:1px solid var(--rule);padding-top:12px}
 .src a{color:var(--ink)}
+/* reading: the sketch's interpretive argument, in the same box on every page */
+.reading{border:2px solid var(--ink);padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.reading .lab{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.reading h2{font-size:1rem;text-transform:uppercase;letter-spacing:.05em;margin:0}
+.reading p{margin:0;max-width:80ch}
 .sitenav{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap;border-bottom:2px solid #000;padding-bottom:10px}.sitenav .home{font-weight:700;letter-spacing:.04em;text-decoration:none;color:#000}.sitenav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0;font-family:"IBM Plex Mono",Consolas,monospace;font-size:.82rem}.sitenav a{color:#000;display:inline-block;padding:6px 0}.sitenav a[aria-current=page]{font-weight:600;text-decoration-thickness:3px}
 </style>
 <main>
@@ -330,5 +335,12 @@ h1{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;letter-spacing:.02em;tex
     <div><h2>How many times</h2><p>No firing log has been published. What is on record: 3 devices, one blast about every 7 seconds (514 per hour per cannon), automatic mode from May to 20 August 2018. The state permit allowed 2 hours a year, about 3,100 blasts. There were 66 days with rain in that period. If the cannons fired about 1 hour per storm, the total would be roughly 100,000 blasts. That figure is an estimate.</p></div>
     <div><h2>Why it could not reach the cloud</h2><p>The blast is very loud at the mouth but spreads out and weakens to ordinary sound within tens of metres. Hail grows 3.5 to 6 km up, inside an updraft of 10 to 25 m/s. Studies have found no measurable effect on hail or rain.</p></div>
   </section>
-  <p class="src">Sources: Expansión, 15 and 20 Aug 2018 (3 devices, acetylene, every 7 s, 500 m claimed radius, 2 h/yr state permit, operating since May); Xataka México (≈120 dB); rainy days and July rainfall from ERA5 and CHIRPS at the plant (see the companion map). Altitudes and temperature levels are typical rainy-season values for Puebla, not measurements from a specific storm.</p>
+  <section class="reading" aria-labelledby="for-h">
+    <span class="lab">Reading · interpretive</span>
+    <h2 id="for-h">Who the cloud was for</h2>
+    <p>The cannon did not ask the cloud for anything. It treated the storm as a threat to stock: new cars parked in the open, waiting to be sold. A radar fired it automatically from May to August 2018, under a state permit for 2 hours a year. The fields around the plant were not part of the calculation.</p>
+    <p>When farmers said the rain had stopped, the cost of that doubt fell on them. In the end the state government paid them from its public disaster insurance, while saying it found no link to the cannons. VW agreed to stop the automatic mode, but kept manual firing.</p>
+    <p>Here the weather is a risk managed for one owner. That is the extractive view this sketch sets against the tiemperos’ <a href="tiemperos-2025.html">relationship with the mountain</a>.</p>
+  </section>
+  <p class="src">Sources: Expansión, 15 and 20 Aug 2018 (3 devices, acetylene, every 7 s, 500 m claimed radius, 2 h/yr state permit, operating since May; VW to stop automatic mode and keep manual firing); Expansión, 17 Sep 2018 (state compensation from its catastrophic-risk insurance; no link found to the cannons); Xataka México (≈120 dB); rainy days and July rainfall from ERA5 and CHIRPS at the plant (see the companion map). Altitudes and temperature levels are typical rainy-season values for Puebla, not measurements from a specific storm.</p>
 </main>
