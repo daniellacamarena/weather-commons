@@ -36,6 +36,7 @@ Working notes for sketch 31. Read this first. Date each entry, and move items to
 - 2026-11-22: title changed from "Hail Daniella Camarena" to "The water cycle".
 - 2026-12-13: a photo on every timeline entry in the archive, each linked to its source and licence.
 - 2026-12-13: reading layer on every page: front-page statement (Spanish and English), “Living with the mountain” (tiemperos), “Who the cloud was for” (hail cannon), a relationship line on each comparison step and in the table, and an archive note on the three strands.
+- 2026-12-13: links to other websites open in a new tab on every page (a small script at the end of each page and template); links between the sketch’s own pages stay in the same tab.
 - 2026-12-13: Laws map fits the screen: it comes right after the title and stretches to the window’s height, with the chosen box’s details beside it on wide screens; the introduction and reading box moved below the map.
 - 2026-12-13: comparison made compact: on wide screens the water cycle, hail cannon and tiemperos drawings sit in one row with the step text right under them; shorter step texts; the side-by-side table folds open. The landing page’s closing line now speaks of living with the cloud and the relations each event leaves behind, not who pays; the table’s “Who bears the cost” row became “What it leaves behind”.
 - 2026-12-13: new “Laws” tab (`laws.html`): an interactive map of rules, proposals and actions on weather modification in Mexico, with a list version, added to every page’s menu.

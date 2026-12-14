@@ -415,3 +415,10 @@ showCloud();
 // recolorear SVGs si cambia el tema
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',drawMap);
 </script>
+<script>
+// links to other websites open in a new tab; links between this sketch’s pages stay in the same tab
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest("a[href]");
+  if (a && /^https?:$/.test(a.protocol) && a.host !== location.host) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+}, true);
+</script>

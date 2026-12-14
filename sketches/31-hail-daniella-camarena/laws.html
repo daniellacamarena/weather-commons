@@ -280,5 +280,12 @@ const GROUPS = [['Overview', ['mx']], ['Hail cannons', ['hail', 'vw', 'pue', 'co
 document.getElementById('groups').innerHTML = GROUPS.map(([g, ids]) => `<div class="group"><h3>${g}</h3>${ids.map(id => { const n = byId[id];
   return `<details><summary>${n.t} <span class="tag">${KIND[n.kind]}</span></summary><p class="mono">${n.sub}</p><p>${n.d}</p>${n.page ? `<p><a href="${n.page[1]}">${n.page[0]} →</a></p>` : ''}${n.src ? srcList(n) : ''}</details>`; }).join('')}</div>`).join('');
 </script>
+<script>
+// links to other websites open in a new tab; links between this sketch’s pages stay in the same tab
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest("a[href]");
+  if (a && /^https?:$/.test(a.protocol) && a.host !== location.host) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+}, true);
+</script>
 </body>
 </html>

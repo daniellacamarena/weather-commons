@@ -44,3 +44,10 @@ h1{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;letter-spacing:.02em;tex
   </section>
   <p class="src">Sources: Expansión, 15 and 20 Aug 2018 (3 devices, acetylene, every 7 s, 500 m claimed radius, 2 h/yr state permit, operating since May; VW to stop automatic mode and keep manual firing); Expansión, 17 Sep 2018 (state compensation from its catastrophic-risk insurance; no link found to the cannons); Xataka México (≈120 dB); rainy days and July rainfall from ERA5 and CHIRPS at the plant (see the companion map). Altitudes and temperature levels are typical rainy-season values for Puebla, not measurements from a specific storm.</p>
 </main>
+<script>
+// links to other websites open in a new tab; links between this sketch’s pages stay in the same tab
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest("a[href]");
+  if (a && /^https?:$/.test(a.protocol) && a.host !== location.host) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+}, true);
+</script>
