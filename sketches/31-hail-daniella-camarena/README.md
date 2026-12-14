@@ -55,7 +55,7 @@ The plant sits in the Puebla–Tlaxcala valley, between the volcanoes and the ci
 
 ## 4. Narrate
 
-One practice is a product: a company buys a machine to push storms away from its property, and the cost, real or feared, falls on the farmers around it. The other is a relationship: a community invites the clouds in for everyone’s fields. Neither has been shown to change a cloud. The difference lies in who decides, who benefits and who pays. Viewers should not conclude that the cannon caused the 2018 drought: the rain near the plant was below normal, but the data cannot show cause.
+One practice is a product: a company buys a machine to push storms away from its property, and the cost, real or feared, falls on the farmers around it. The other is a relationship: a community invites the clouds in for everyone’s fields. Neither has been shown to change a cloud. The difference lies in how each lives with the cloud, and in the relations each event leaves behind: distrust between the plant and the fields around it, or ties between village, mountain, water and maize renewed every year. Viewers should not conclude that the cannon caused the 2018 drought: the rain near the plant was below normal, but the data cannot show cause.
 
 Every page carries this reading in a box labelled “Reading · interpretive”: the tiemperos live in *reciprocidad* with the mountain, a cycle of asking, receiving and giving thanks, in which people are part of nature; the hail cannon takes an extractive view, in which the cloud is a risk to stock managed for one owner. The front page states it, the tiemperos and hail cannon pages develop it, the comparison adds a relationship line to each step, and the archive reads its three strands through it.
 
