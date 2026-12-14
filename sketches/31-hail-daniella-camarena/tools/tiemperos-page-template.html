@@ -52,3 +52,10 @@ h1{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;letter-spacing:.02em;tex
   </section>
   <p class="src">Sources: Julio Glockner Rossainz, “La nube y el sueño”, <a href="https://new.revistacienciasunam.com/images/stories/Articles/90/06/La%20nube%20y%20el%20sueno.pdf"><i>Ciencias</i> 90</a>, UNAM, April–June 2008, pp. 68–76 (quote on p. 75). Mario Galeana, “Plegarias para un cráter: rituales de lluvia a la sombra de los volcanes”, <a href="https://www.revistadelauniversidad.mx/articles/94d4b624-6efb-4621-9ffb-a32bc90af614/plegarias-para-un-crater-rituales-de-lluvia-a-la-sombra-de-los-volcanes">Revista de la Universidad de México</a>, 2025 (Cenobio Jiménez of San Mateo Ozolco; El Ombligo at ~4,200 m; dates 12 March, 3 May, 30 August; Glockner’s fieldwork). “Los graniceros”, <a href="https://amoxpouhque.blogspot.com/2011/08/los-graniceros.html">Por los caminos de la región de los Volcanes</a>, 2011 (names, Alcalican cave, November thanksgiving); a blog without cited sources, so those details are unverified. Clothing, music and other ritual details are not described in either source and are not drawn. “Living with the mountain” is this sketch’s reading of these sources; background on indigenous peoples and nature: INPI, “<a href="https://www.gob.mx/inpi/articulos/los-pueblos-indigenas-y-su-relacion-con-el-medio-ambiente">Los pueblos indígenas y su relación con el medio ambiente</a>”, 2017.</p>
 </main>
+<script>
+// links to other websites open in a new tab; links between this sketch’s pages stay in the same tab
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest("a[href]");
+  if (a && /^https?:$/.test(a.protocol) && a.host !== location.host) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+}, true);
+</script>
